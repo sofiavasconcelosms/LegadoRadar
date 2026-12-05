@@ -1,3 +1,4 @@
 .env
 venv/
+venv_teste/
 __pycache__/
